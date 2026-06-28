@@ -1,0 +1,18 @@
+{
+  "name": "Mídia Hustler Premium Hub",
+  "short_name": "MídiaHustler",
+  "description": "Distribuição Avançada de Conteúdos Digitais, Jogos PSP, APKs e Multimédia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#0055ff",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='%230055ff'><rect width='512' height='512' rx='120'/><path d='M150 130h50v252h-50zm162 0h50v252h-50zm-81 60h50v132h-50z' fill='white'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
